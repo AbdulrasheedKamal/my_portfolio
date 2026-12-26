@@ -4,7 +4,7 @@ Mathematics, machine learning and scientific computing.
 
 This is the source of my personal website, where I collect my projects, derivations, simulations and course materials.
 
-**Live site:** [abdulrasheedkamal.github.io](https://abdulrasheedkamal.github.io)
+**Live site:** [mydocs-pearl.vercel.app](https://mydocs-pearl.vercel.app)
 
 ## Featured projects
 
@@ -19,7 +19,7 @@ The site also covers integral evaluations, an IMO 2026 Problem 5 solution, a phy
 
 ## Built with
 
-A single `index.html` file with plain HTML and CSS. It has no JavaScript and no build step. The font (Inter) loads from Google Fonts.
+An `index.html` file and a `profile.jpg` photo, built with plain HTML and CSS. It uses a little JavaScript and has no build step. The fonts (Schibsted Grotesk and Fira Mono) load from Google Fonts.
 
 ## Run locally
 
@@ -29,9 +29,15 @@ cd AbdulrasheedKamal.github.io
 python -m http.server 8000
 ```
 
+Then open `http://localhost:8000`. You can also open `index.html` directly in a browser.
+
+## Add a project
+
+Add a line to the `P` list in `index.html`: category (`ml`, `sci` or `math`), symbol, title, description, then the GitHub repo name or X post ID.
 
 ## Contact
 
 - Email: [abdulrasheedkamal40@gmail.com](mailto:abdulrasheedkamal40@gmail.com)
 - GitHub: [@AbdulrasheedKamal](https://github.com/AbdulrasheedKamal)
 - X: [@kamall282](https://x.com/kamall282)
+- Facebook: [Profile](https://www.facebook.com/share/1Jo23auaF5/?mibextid=wwXIfr)
