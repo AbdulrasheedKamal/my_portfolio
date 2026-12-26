@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdulrasheed Kamal | Mathematics, ML & Scientific Computing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0a0a0b; --card:#111113; --border:#27272a; --text:#f4f4f5; --muted:#a1a1aa; --accent:#38bdf8; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Inter',system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+  .container { max-width:1120px; margin:0 auto; padding:0 24px; }
+  header { padding:100px 0 60px; text-align:center; }
+  header img { width:150px; height:150px; border-radius:50%; object-fit:cover; border:3px solid var(--border); margin-bottom:24px; }
+  header h1 { font-size:clamp(2rem, 9vw, 3.4rem); font-weight:700; letter-spacing:-1px; }
+  header .tagline { font-size:1.4rem; color:var(--muted); margin:12px 0 20px; }
+  .links { display:flex; justify-content:center; gap:20px; flex-wrap:wrap; color:var(--muted); }
+  section { padding:80px 0; }
+  h2 { font-size:2rem; margin-bottom:40px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr)); gap:24px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:28px; transition:all .2s; }
+  .card:hover { border-color:#3f3f46; transform:translateY(-4px); }
+  .card h3 { font-size:1.25rem; margin-bottom:8px; }
+  .card .meta { color:var(--muted); font-size:.85rem; margin-bottom:12px; }
+  .tags { display:flex; gap:8px; flex-wrap:wrap; margin-top:16px; }
+  .tag { background:#18181b; border:1px solid var(--border); padding:4px 10px; border-radius:999px; font-size:.75rem; color:var(--muted); }
+  .timeline { border-left:2px solid var(--border); padding-left:28px; }
+  .timeline-item { margin-bottom:40px; position:relative; }
+  .timeline-item::before { content:''; position:absolute; left:-35px; top:4px; width:12px; height:12px; background:var(--accent); border-radius:50%; }
+  .skills { display:flex; flex-wrap:wrap; gap:12px; }
+  .skill { background:var(--card); border:1px solid var(--border); padding:8px 16px; border-radius:999px; }
+  footer { text-align:center; padding:60px 0; color:var(--muted); border-top:1px solid var(--border); overflow-wrap:anywhere; }
+  .imo-image { width:100%; border-radius:12px; margin-top:16px; border:1px solid var(--border); }
+</style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <img src="https://pbs.twimg.com/profile_images/2083966428068147200/FEuDLQkR.jpg" alt="Abdulrasheed Kamal">
+      <h1>Abdulrasheed Kamal</h1>
+      <p class="tagline">Mathematics · Machine Learning · Scientific Computing</p>
+      <div class="links">
+        <a href="mailto:abdulrasheedkamal40@gmail.com">abdulrasheedkamal40@gmail.com</a>
+        <span>·</span>
+        <a href="https://github.com/AbdulrasheedKamal" target="_blank">GitHub</a>
+        <span>·</span>
+        <a href="https://x.com/kamall282" target="_blank">X / Twitter</a>
+        <span>·</span>
+        <span>+234 905 960 559</span>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <h2>About</h2>
+      <p style="font-size:1.15rem; max-width:780px; color:var(--muted);">
+        I dig into the mathematical foundations of machine learning and scientific computing. From hand-deriving transformer components and backpropagation through time, to building universal differential equation solvers and physics-informed neural networks, I focus on rigorous understanding and working implementations.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Selected Work</h2>
+      <div class="grid">
+        <!-- Previous major projects -->
+        <div class="card">
+          <h3>uDESolve — Universal Differential Equation Solver</h3>
+          <p>Automatic classification and solving of ODEs, PDEs, fractional equations, and systems with symbolic + numerical methods.</p>
+          <p style="margin-top:12px;"><a href="https://github.com/AbdulrasheedKamal/uDESolve" target="_blank">GitHub →</a></p>
+        </div>
+        <div class="card">
+          <h3>Navier-Stokes Cavity Flow (2D & 3D)</h3>
+          <p>Finite-difference solvers for incompressible Navier-Stokes using vorticity-streamfunction formulation with visualization and validation.</p>
+          <p style="margin-top:12px;"><a href="https://github.com/AbdulrasheedKamal/navier-stokes-cavity-flow" target="_blank">GitHub →</a></p>
+        </div>
+        <div class="card">
+          <h3>6-DOF Rocket Trajectory Optimization</h3>
+          <p>Shooting-method optimization of pitch program for 200 km apogee with quaternion attitude dynamics and 3D visualization.</p>
+          <p style="margin-top:12px;"><a href="https://github.com/AbdulrasheedKamal/rocket-6dof-optimization" target="_blank">GitHub →</a></p>
+        </div>
+        <div class="card">
+          <h3>From-Scratch LLM Training</h3>
+          <p>Full hand-derived Llama-style model: embeddings, attention, RoPE, SwiGLU, RMSNorm, residuals, backpropagation, and Adam.</p>
+          <p style="margin-top:12px;"><a href="https://x.com/kamall282/status/2136031831627620370" target="_blank">Full math →</a></p>
+        </div>
+
+        <!-- All requested posts -->
+        <div class="card">
+          <h3>IMO 2026 Problem 5 Solution</h3>
+          <p>Complete two-approach solution to the functional inequality proposed by Latvia. Clean mathematical write-up.</p>
+          <img class="imo-image" src="https://pbs.twimg.com/media/HZaTB_TXUAAKiOi.jpg" alt="IMO 2026">
+          <p style="margin-top:12px;"><a href="https://x.com/kamall282/status/2132053147598336425" target="_blank">View solution →</a></p>
+        </div>
+        <div class="card">
+          <h3>Burgers Equation via Method of Lines</h3>
+          <p>Full MATLAB implementation of the 1D viscous Burgers equation using spatial discretization + ode15s, with 3D visualization of shock formation.</p>
+          <p style="margin-top:12px;"><a href="https://x.com/kamall282/status/2122748426840367433" target="_blank">Full code & explanation →</a></p>
+        </div>
+        <div class="card">
+          <h3>Exact Evaluation of an Arctan Integral</h3>
+          <p>Closed-form evaluation of a definite integral involving arctangent using Feynman’s trick, order switching, and partial fractions.</p>
+          <p style="margin-top:12px;"><a href="https://x.com/kamall282/status/2121865959489061291" target="_blank">See the derivation →</a></p>
+        </div>
+        <div class="card">
+          <h3>Physics-Informed Neural Network for the Wave Equation</h3>
+          <p>MATLAB implementation of a PINN solving a 2D wave equation from scratch using dlnetwork, automatic differentiation, and Adam optimization.</p>
+          <p style="margin-top:12px;"><a href="https://x.com/kamall282/status/2118747042302288363" target="_blank">Full implementation →</a></p>
+        </div>
+        <div class="card">
+          <h3>Triple Integral Evaluation via Fubini</h3>
+          <p>Evaluated a complex integral by rewriting it as a triple integral, applying Fubini’s theorem, and simplifying with partial fractions.</p>
+          <p style="margin-top:12px;"><a href="https://x.com/kamall282/status/2116823121437069778" target="_blank">Full solution →</a></p>
+        </div>
+        <div class="card">
+          <h3>Integral via Mellin Transform & Contour Integration</h3>
+          <p>Computed a definite integral using the Mellin transform and contour integration, resulting in a closed form involving Catalan’s constant.</p>
+          <p style="margin-top:12px;"><a href="https://x.com/kamall282/status/2114607339084906714" target="_blank">See the derivation →</a></p>
+        </div>
+        <div class="card">
+          <h3>Closed Form of an Improper Integral</h3>
+          <p>Derived the closed form of an improper integral using Feynman techniques and generalized it to the Dirichlet integral.</p>
+          <p style="margin-top:12px;"><a href="https://x.com/kamall282/status/2109181363001716997" target="_blank">View the work →</a></p>
+        </div>
+        <div class="card">
+          <h3>Automobile Price Prediction from Scratch in MATLAB</h3>
+          <p>Full machine learning pipeline in MATLAB: data cleaning, dummy encoding, normalization, ensemble regression, and performance evaluation on UCI automobile data.</p>
+          <p style="margin-top:12px;"><a href="https://x.com/kamall282/status/2106629610817413348" target="_blank">Full walkthrough →</a></p>
+        </div>
+        <div class="card">
+          <h3>Complex Analysis + Feynman on Inverse Tangent</h3>
+          <p>Used complex analysis to expand the inverse tangent, then applied Feynman techniques to evaluate the resulting integral.</p>
+          <p style="margin-top:12px;"><a href="https://x.com/kamall282/status/2101378607209701796" target="_blank">See the derivation →</a></p>
+        </div>
+        <div class="card">
+          <h3>Volterra Integral Equation from American Journal of Physics</h3>
+          <p>Solved a second-order Volterra integral equation describing a falling chain with friction using Feynman techniques.</p>
+          <p style="margin-top:12px;"><a href="https://x.com/kamall282/status/2087635912033267856" target="_blank">View the solution →</a></p>
+        </div>
+        <div class="card">
+          <h3>Numerical Simulation of the Wave Equation</h3>
+          <p>MATLAB implementation and visualization of the wave equation, including a short video demonstration of the simulation.</p>
+          <p style="margin-top:12px;"><a href="https://x.com/kamall282/status/2086537209042157953" target="_blank">Watch the simulation →</a></p>
+        </div>
+        <div class="card">
+          <h3>4D Integral → Riemann Zeta Function</h3>
+          <p>A 4-dimensional integral that evaluates to the Riemann zeta function ζ.</p>
+          <p style="margin-top:12px;"><a href="https://x.com/kamall282/status/2135831461156536713" target="_blank">See the derivation →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Teaching & Courses</h2>
+      <div class="card" style="max-width:600px;">
+        <h3>Complete Course Collection</h3>
+        <p>Original materials on Python, Pandas, Matplotlib, MATLAB (functions, symbolic toolbox, numerical methods), LSTM, image classification, and deep learning fundamentals.</p>
+        <p style="margin-top:16px;"><a href="https://drive.google.com/drive/folders/1txLM135y4wSmW_Rhpk6FKMjuQJWuZHZi?usp=share_link" target="_blank">Open Google Drive →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span class="skill">Transformers & Attention</span>
+        <span class="skill">Backpropagation (incl. BPTT)</span>
+        <span class="skill">Physics-Informed Neural Networks</span>
+        <span class="skill">Differential Equation Solvers</span>
+        <span class="skill">Finite Difference & FEM</span>
+        <span class="skill">MATLAB / Simulink</span>
+        <span class="skill">Python (NumPy, Pandas)</span>
+        <span class="skill">Complex Analysis & Integrals</span>
+        <span class="skill">Optimization</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      Abdulrasheed Kamal · abdulrasheedkamal40@gmail.com · github.com/AbdulrasheedKamal
+    </div>
+  </footer>
+</body>
+</html>
